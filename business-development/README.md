@@ -2,7 +2,7 @@
 
 ## 21 · Lead Generation: finding banks where credit risk is rising
 
-**[Open the full case study (PDF)](Portfolio_Lead_Generation.pdf)**
+**[Open the full case study (PDF)](Portfolio_Lead_Generation.pdf)** · [Download PDF](https://github.com/dhitakusuma88-nice/radhita-portfolio/raw/main/business-development/Portfolio_Lead_Generation.pdf)
 
 *Anonymised: institution names, people and email addresses are removed or masked.*
 
@@ -41,4 +41,4 @@ Excel · LinkedIn · Apollo · bank published reports
 - Interest-income growth uses net interest income where gross interest income was not published.
 - Contact details are withheld for privacy; screenshots are masked.
 
-[Open the full case study (PDF)](Portfolio_Lead_Generation.pdf)
+[Open the full case study (PDF)](Portfolio_Lead_Generation.pdf) · [Download PDF](https://github.com/dhitakusuma88-nice/radhita-portfolio/raw/main/business-development/Portfolio_Lead_Generation.pdf)
